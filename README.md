@@ -22,11 +22,19 @@ This repository presents my final-year undergraduate thesis investigating **ligh
 ---
 
 ## 🛠️ Tools & Methodology
-* **Modeling & Simulation:** `[e.g., COMSOL Multiphysics v6.3 / ElmerGUI / Gmsh / Python]`
-* **Data Analysis & Plotting:** `Python` (`NumPy`, `SciPy`, `Matplotlib`)
-* **Documentation & Typesetting:** `LaTeX`
+* **Conceptual 3D Modeling:** Blender v5.2
+* **Mesh Generation:** Gmsh
+* **Multiphysics & FEA Simulation:** Elmer Multiphysics (`ElmerGUI`, UMFPack direct solver, custom `MATC` functions)
+* **Visual Post-Processing & Data Extraction:** ParaView
+* **Data Analysis & Plotting:** Python v3.14 (`Pandas`, `NumPy`, `Matplotlib`)
+* **Documentation & Typesetting:** LaTeX
 
 ---
+
+## 📊 Key Results & Highlights
+* **Idealized Linear Baseline:** Peak potential of **10.2 MV** at the coil locus with a theoretical upper-bound yield of **149.7 MJ** (assuming a 50 Ω load over 100 μs).
+* **Non-Linear Ionized Soil Reality:** Dielectric breakdown ($E_c = 300\text{ kV/m}$) clips the peak potential to **1.08 MV**, reducing the realistic harvestable energy yield to **1.92 MJ** (a **98.7%** reduction).
+* **Engineering Takeaway:** Soil ionization acts as an intrinsic energy-dampening layer, establishing **1.92 MJ** as a physically grounded baseline for sizing future inductive coils and high-voltage capacitors.
 
 ## 📂 Repository Structure
 ```text
